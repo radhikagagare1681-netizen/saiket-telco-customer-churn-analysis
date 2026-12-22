@@ -19,6 +19,8 @@ End-to-end Business Analysis project on the **Telco Customer Churn** dataset (**
 - **Exploratory Data Analysis**
   - Generated summary statistics and visual distributions for numerical/categorical features and churn vs. non-churn proportions.
 - **Tenure Segmentation Visualization**
+- ### Task 4: Customer Segmentation
+![Task 4 Customer Segmentation](Customer_segmentation.png)
   - Built interactive Plotly visualizations: donut chart for customer distribution by tenure (`0-12 months`, `13-36 months`, `37+ months`) and clustered bar chart comparing average monthly charges and churn rate.
 - **Advanced Churn Breakdown**
   - Analyzed customer counts, average monthly/total charges, and churn rates across `tenure_group`, `contract`, `payment_method`, `senior_citizen_label` / `senior_citizen`, and `gender`.
